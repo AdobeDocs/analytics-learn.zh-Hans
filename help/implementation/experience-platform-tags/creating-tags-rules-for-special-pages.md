@@ -35,4 +35,4 @@ ht-degree: 100%
 
 除了在每个页面上收集的数据之外，您在特定页面上还有必须收集的其他数据。 这段视频展示如何合并这些数据和常规数据并将它发送到 Adobe Analytics。
 
->[!VIDEO](https://video.tv.adobe.com/v/28770/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3507507/?captions=chi_hans&quality=12&learn=on)

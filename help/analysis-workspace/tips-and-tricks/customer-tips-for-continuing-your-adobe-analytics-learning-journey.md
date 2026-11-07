@@ -53,7 +53,7 @@ ht-degree: 76%
 
 | 客户：<br>Jason Jamnik | Follett Corporation 分析经理 |
 |------------|------------|
-| ![Jason Klapmeier](assets/jasonjamnik.jpg) | **下面这些资源帮助我在使用 Adobe Analytics 方面成为专家**<br>“不要浅尝辄止！ 你现在已掌握 Adobe Analytics 的基础知识，可继续学习和处理越来越复杂的用例。 以下是我使用的资源，以及我为新加入我们在Follett的团队的分析人员给出的提示。”<br><br>[阅读Jason的提示](https://experienceleaguecommunities.adobe.com/t5/Adobe-Analytics-Discussions/Here-are-the-resources-I-used-to-become-an-expert-at-using-Adobe/m-p/354226) |
+| ![Jason Klapmeier](assets/jasonjamnik.jpg) | **下面这些资源帮助我在使用 Adobe Analytics 方面成为专家**<br>“不要浅尝辄止！ 你现在已掌握 Adobe Analytics 的基础知识，可继续学习和处理越来越复杂的用例。 以下是我使用的资源，以及我为新加入我们在Follett的团队的分析人员给出的提示。”<br><br>[阅读Jason的提示](https://experienceleaguecommunities.adobe.com/t5/Adobe-Analytics-Discussions/Here-are-the-resources-I-used-to-become-an-expert-at-using-Adobe/m-p/354226?profile.language=zh-Hans) |
 
 | 客户：<br>Sam Liss | Equinox 分析工程师 |
 |------------|------------|
