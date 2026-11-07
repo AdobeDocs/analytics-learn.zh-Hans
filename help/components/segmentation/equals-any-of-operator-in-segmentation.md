@@ -33,4 +33,4 @@ ht-degree: 47%
 
 “等于任何”和“不等于任何”区段运算符可用于筛选到特定项目的列表，而不是使用多个OR语句或“包含任何”。 使用这些运算符而不是“包含任何”还有助于加快查询速度。 有关详细文档，请访问[区段的比较运算符](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segment-reference/seg-operators.html?lang=zh-Hans){target="_blank"}。
 
->[!VIDEO](https://video.tv.adobe.com/v/32960/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3507290/?captions=chi_hans&quality=12&learn=on)

@@ -32,4 +32,4 @@ ht-degree: 0%
 
 本视频说明如何使用虚拟报表包的访问设置，在Adobe Analytics中使用事件来触发新访问的开始。
 
->[!VIDEO](https://video.tv.adobe.com/v/23129/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3507556/?captions=chi_hans&quality=12&learn=on)

@@ -38,6 +38,6 @@ ht-degree: 52%
 
 了解[!DNL Data Warehouse]如何以Tableau数据提取(TDE)文件格式提交报告，以便您民主化和合并来自Adobe Analytics外部的数据。
 
->[!VIDEO](https://video.tv.adobe.com/v/341449/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3507434/?captions=chi_hans&quality=12&learn=on)
 
 有关此功能的更多信息，请参阅[文档](https://experienceleague.adobe.com/zh-hans/docs/analytics/export/data-warehouse/t-tableau)。

@@ -46,4 +46,4 @@ ht-degree: 100%
 
 澳大利亚最大的鞋类零售商 [!DNL Accent Group] 通过在实体和数字接触点营造优秀的客户体验而提高销量和转化率。 观看 [!DNL Accent Group] 如何使用 Adobe Experience Cloud 创造无缝的数字体验。
 
->[!VIDEO](https://video.tv.adobe.com/v/31505/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3507273/?captions=chi_hans&quality=12&learn=on)
