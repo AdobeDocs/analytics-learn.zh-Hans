@@ -22,7 +22,7 @@ ht-degree: 63%
 
 本视频说明如何在[!DNL Workspace]项目上使用[!UICONTROL 使用情况日志跟踪]，这可以帮助您更好地了解用户对Adobe Analytics的使用情况。
 
->[!VIDEO](https://video.tv.adobe.com/v/22922/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509973/?captions=chi_hans&quality=12&learn=on)
 
 [!DNL Workspace] 跟踪选项包括：
 
